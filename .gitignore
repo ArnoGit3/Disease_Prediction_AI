@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Ignore raw datasets
+data/raw/
+
+# Logs
+*.log
+
+# OS system files
+.DS_Store
+Thumbs.db
