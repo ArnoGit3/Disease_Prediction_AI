@@ -1,0 +1,30 @@
+<h2>Research & API Access</h2>
+
+<table class="table">
+
+<tr>
+<th>Year</th>
+<th>Temperature</th>
+<th>Rainfall</th>
+<th>Malaria</th>
+</tr>
+
+{% for row in data %}
+
+<tr>
+<td>{{ row.year }}</td>
+<td>{{ row.temperature }}</td>
+<td>{{ row.rainfall }}</td>
+<td>{{ row.malaria_incidence }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<hr>
+
+<h4>Model Evaluation Snapshot</h4>
+
+<img src="/static/model_outputs/model_performance.png"
+class="img-fluid">
